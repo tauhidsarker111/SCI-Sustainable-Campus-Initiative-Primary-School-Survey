@@ -7,7 +7,7 @@ import { openDb } from "./db.mjs";
 
 const { KOBO_TOKEN: token, KOBO_ASSET: asset = "aqwtonRWf2VVPdCjF3DU73" } = process.env;
 const base = new URL(process.env.KOBO_BASE || "https://kf.kobotoolbox.org").origin;
-if (!token) { console.error("KOBO_TOKEN is empty. Put your token in .env.local (see README, step 5)."); process.exit(1); }
+if (!token) { console.error("KOBO_TOKEN is empty. Put your token in .env.local (see "Import photos" in README)."); process.exit(1); }
 const { schoolIdField, fields } = JSON.parse(await readFile(new URL("../data/photo-fields.json", import.meta.url), "utf8"));
 const db = openDb();
 const known = new Set((await db.execute("SELECT id FROM schools")).rows.map((r) => r.id));
