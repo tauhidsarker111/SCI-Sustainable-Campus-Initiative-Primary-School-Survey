@@ -17,8 +17,10 @@ export type Note = { school: string; section: string; title: string; problems: s
 export type Tally = Record<Status, number> & { critical: number; high: number };
 
 // Results are cached until an admin changes something (updateTag) or an hour passes.
+// Each deployment has its own cache, because a deploy may load new data into the database.
+const release = process.env.VERCEL_DEPLOYMENT_ID ?? process.env.VERCEL_GIT_COMMIT_SHA ?? "local";
 const cached = <A extends unknown[], R>(name: string, fn: (...a: A) => Promise<R>) =>
-  unstable_cache(fn, [name], { tags: [TAG], revalidate: 3600 });
+  unstable_cache(fn, [name, release], { tags: [TAG], revalidate: 3600 });
 const rows = async <T>(sql: string, args: (string | number)[] = []) => (await db().execute({ sql, args })).rows.map((r) => ({ ...r })) as T[];
 
 const SCHOOL = `SELECT s.*, (SELECT count(*) FROM photos p WHERE p.school_id=s.id AND p.approved=1) AS photos,
