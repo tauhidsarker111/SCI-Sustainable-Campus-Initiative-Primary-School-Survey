@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { LocationForm, LoginForm, PhotoUpload } from "@/components/AdminForms";
-import { getSchools } from "@/lib/data";
+import { getAllSchools } from "@/lib/data";
 import { db } from "@/lib/db";
 import { bn, CONDITION, LOC, meta, PRIORITY, question, section, STATUS, unionName } from "@/lib/meta";
 import { adminReady, isAdmin } from "@/lib/session";
 import EditForm from "@/components/EditForm";
 import { saveBasics, saveCounts, saveNeeds, saveNote, saveSection } from "./edit-actions";
+import { addSchool, showSchool } from "./site-actions";
 import { approveAll, reviewPhoto, signOut, toggleText } from "./actions";
 
 export const dynamic = "force-dynamic";
@@ -26,14 +27,15 @@ export default async function Admin({ searchParams }: { searchParams: Promise<{ 
     <div className="wrap narrow"><h1>প্রশাসন লগইন</h1>
       {adminReady() ? <LoginForm /> : <p className="warn">এখনো পাসওয়ার্ড ঠিক করা হয়নি। .env.local ফাইলে (বা Vercel-এর Environment Variables-এ) ADMIN_PASSWORD দিন, অন্তত ১০ অক্ষর।</p>}</div>);
   const { school = "" } = await searchParams;
-  const schools = await getSchools(), s = schools.find((x) => x.id === school);
+  const schools = await getAllSchools(), s = schools.find((x) => x.id === school);
   const pending = new Map((await db().execute("SELECT school_id, count(*) AS n FROM photos WHERE approved=0 GROUP BY 1")).rows.map((r) => [String(r.school_id), Number(r.n)]));
   const list = [...schools].sort((a, b) => ORDER[a.loc] - ORDER[b.loc] || a.id.localeCompare(b.id));
   if (!s) return (
-    <div className="wrap"><div className="split"><h1>প্রশাসন</h1><form action={signOut}><button className="btn ghost">লগআউট</button></form></div>
+    <div className="wrap"><div className="split"><h1>প্রশাসন</h1><div className="acts"><Link className="btn" href="/admin/settings">ওয়েবসাইটের তথ্য ও পাসওয়ার্ড</Link><form action={signOut}><button className="btn ghost">লগআউট</button></form></div></div>
       <p className="lead">বিদ্যালয়ের নামে চাপ দিয়ে যেকোনো তথ্য বদলান। যাদের অবস্থান ঠিক করা দরকার, তারা আগে আছে। {[...pending.values()].reduce((a, b) => a + b, 0) > 0 && `${bn([...pending.values()].reduce((a, b) => a + b, 0))}টি ছবি অনুমোদনের অপেক্ষায়।`}</p>
+      <details><summary>নতুন বিদ্যালয় যোগ করুন</summary><EditForm action={addSchool} id="new" button="যোগ করে তথ্য লিখুন"><div className="grid"><F n="name" l="বিদ্যালয়ের নাম" v="" wide /><S n="union" l="ইউনিয়ন" v="" none="বেছে নিন" o={meta.unions.map((u) => [u.code, u.bn])} /><F n="emis" l="ইএমআইএস কোড" v="" /></div></EditForm></details>
       <div className="scroll"><table><thead><tr><th scope="col">বিদ্যালয়</th><th scope="col">ইউনিয়ন</th><th scope="col">অবস্থান</th><th scope="col">অপেক্ষমাণ ছবি</th></tr></thead>
-        <tbody>{list.map((x) => <tr key={x.id}><th scope="row"><Link href={`/admin?school=${x.id}`}>{x.name}</Link></th><td>{unionName(x.union)}</td><td><span className={`loc ${x.loc}`}>{LOC[x.loc]}</span></td><td className="n">{bn(pending.get(x.id) ?? 0)}</td></tr>)}</tbody></table></div></div>);
+        <tbody>{list.map((x) => <tr key={x.id}><th scope="row"><Link href={`/admin?school=${x.id}`}>{x.name}</Link>{x.hidden && <small>ওয়েবসাইট থেকে সরানো</small>}</th><td>{unionName(x.union)}</td><td><span className={`loc ${x.loc}`}>{LOC[x.loc]}</span></td><td className="n">{bn(pending.get(x.id) ?? 0)}</td></tr>)}</tbody></table></div></div>);
 
   const q = (sql: string) => db().execute({ sql, args: [s.id] }).then((r) => r.rows);
   const [photos, answers, needs, notes, log] = await Promise.all([
@@ -52,6 +54,7 @@ export default async function Admin({ searchParams }: { searchParams: Promise<{ 
       <p className="crumb"><Link href="/admin">প্রশাসন</Link></p>
       <h1>{s.name}</h1><p className="lead">{s.address}. <Link href={`/schools/${s.id}`}>ওয়েবসাইটে দেখুন</Link></p>
       <nav className="jump" aria-label="এই পাতায়"><a href="#basics">মূল তথ্য</a><a href="#counts">শ্রেণি ও সংখ্যা</a><a href="#answers">প্রশ্নের উত্তর</a><a href="#needs">চাহিদা</a><a href="#notes">মন্তব্য</a><a href="#place">অবস্থান</a><a href="#photos">ছবি</a><a href="#hide">লেখা লুকানো</a><a href="#log">পরিবর্তনের তালিকা</a></nav>
+      {s.hidden && <p className="warn">এই বিদ্যালয়টি এখন ওয়েবসাইটে দেখানো হচ্ছে না।</p>}
       <p className="warn">এখানে যা লিখবেন তা সবার জন্য প্রকাশিত হবে। শিক্ষার্থীর নাম, ফোন নম্বর বা ব্যক্তিগত তথ্য লিখবেন না।</p>
       <section id="basics"><h2>মূল তথ্য</h2><EditForm action={saveBasics} id={s.id}><div className="grid" key={keyOf([s.name, s.union, s.emis, s.ward, s.address, s.headTeacher, s.established, s.nationalized, s.cleaner, s.guard, s.ind])}>
         <F n="name" l="বিদ্যালয়ের নাম" v={s.name} wide /><S n="union" l="ইউনিয়ন" v={s.union} o={meta.unions.map((u) => [u.code, u.bn])} /><F n="emis" l="ইএমআইএস কোড" v={s.emis} /><F n="ward" l="ওয়ার্ড" v={s.ward} /><F n="headTeacher" l="প্রধান শিক্ষক" v={s.headTeacher} /><N n="established" l="প্রতিষ্ঠার বছর" v={s.established} /><N n="nationalized" l="জাতীয়করণের বছর" v={s.nationalized} />
@@ -77,6 +80,7 @@ export default async function Admin({ searchParams }: { searchParams: Promise<{ 
       <section id="hide"><h2>লেখা লুকানো</h2><p className="lead">কোনো লেখা প্রকাশের উপযুক্ত না হলে লুকান। তথ্য মুছে যাবে না।</p>
         <ul className="texts">{texts.map((t) => <li key={t.kind + t.k} className={t.hidden ? "off" : ""}><div><b>{t.head}</b>{t.body.filter(Boolean).map((b, i) => <span key={i}>{String(b)}</span>)}</div>
           <form action={toggleText}><input type="hidden" name="id" value={s.id} /><input type="hidden" name="kind" value={t.kind} /><input type="hidden" name="key" value={t.k} /><button name="hide" value={t.hidden ? "0" : "1"}>{t.hidden ? "দেখান" : "লুকান"}</button></form></li>)}</ul></section>
+      <section id="show"><h2>{s.hidden ? "ওয়েবসাইটে ফিরিয়ে আনুন" : "ওয়েবসাইট থেকে সরান"}</h2><p className="lead">{s.hidden ? "মানচিত্র, তালিকা ও মোট সংখ্যায় আবার যোগ হবে।" : "মানচিত্র, তালিকা ও মোট সংখ্যা থেকে বাদ যাবে। তথ্য মুছবে না, পরে ফিরিয়ে আনা যাবে।"}</p><form action={showSchool} className="stack"><input type="hidden" name="id" value={s.id} /><button className="btn ghost fit" name="hide" value={s.hidden ? "0" : "1"}>{s.hidden ? "ফিরিয়ে আনুন" : "সরান"}</button></form></section>
       <section id="log"><h2>সাম্প্রতিক পরিবর্তন</h2>{log.length ? <ul className="log">{log.map((e) => <li key={String(e.id)}><b>{String(e.item)}</b> <small className="soft">{new Date(`${String(e.at).replace(" ", "T")}Z`).toLocaleString("bn-BD", { timeZone: "Asia/Dhaka", dateStyle: "medium", timeStyle: "short" })}</small><span>আগে: <del>{e.old === null ? "খালি" : String(e.old).slice(0, 300)}</del></span><span>এখন: <ins>{e.new === null ? "খালি" : String(e.new).slice(0, 300)}</ins></span></li>)}</ul> : <p className="empty">এখনো কিছু বদলানো হয়নি।</p>}</section>
     </div>
   );

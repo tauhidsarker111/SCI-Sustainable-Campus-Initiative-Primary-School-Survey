@@ -7,6 +7,7 @@ const db = openDb();
 const schema = await readFile(new URL("../lib/schema.sql", import.meta.url), "utf8");
 const schools = JSON.parse(await readFile(new URL("../data/schools.json", import.meta.url), "utf8"));
 await db.executeMultiple(schema);
+if (!(await db.execute("PRAGMA table_info(schools)")).rows.some((c) => c.name === "hidden")) await db.execute("ALTER TABLE schools ADD COLUMN hidden INTEGER NOT NULL DEFAULT 0");
 
 const loaded = async () => (await db.execute("SELECT 1 FROM settings WHERE key='loaded'")).rows.length > 0;
 const markLoaded = () => db.execute("INSERT INTO settings (key, value) VALUES ('loaded', datetime('now')) ON CONFLICT DO NOTHING");

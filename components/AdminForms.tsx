@@ -3,14 +3,33 @@ import { useActionState, useMemo, useState } from "react";
 import { addPhoto, saveLocation, signIn, type Result } from "@/app/admin/actions";
 import { bn } from "@/lib/meta";
 import { inKaliganj, parsePlace } from "@/lib/place";
+import { savePassword, savePortrait } from "@/app/admin/site-actions";
+import EditForm from "./EditForm";
 import SchoolMap from "./SchoolMap";
 
 const Say = ({ r }: { r: Result }) => <p aria-live="polite" className={r.error ? "warn" : r.ok ? "okay" : "none"}>{r.error ?? r.ok}</p>;
 
+/** Password field with a show/hide button. */
+function Secret({ name, label, auto }: { name: string; label: string; auto: string }) {
+  const [shown, setShown] = useState(false);
+  return <div className="field"><label htmlFor={name}>{label}</label><div className="secret"><input id={name} type={shown ? "text" : "password"} name={name} required autoComplete={auto} autoCapitalize="none" autoCorrect="off" spellCheck={false} /><button type="button" aria-pressed={shown} aria-controls={name} aria-label={`${label} ${shown ? "লুকান" : "দেখান"}`} onClick={() => setShown(!shown)}>{shown ? "লুকান" : "দেখান"}</button></div></div>;
+}
 export function LoginForm() {
   const [r, act, busy] = useActionState(signIn, {});
-  const [shown, setShown] = useState(false);
-  return <form action={act} className="stack"><div className="field"><label htmlFor="password">পাসওয়ার্ড</label><div className="secret"><input id="password" type={shown ? "text" : "password"} name="password" required autoComplete="current-password" autoCapitalize="none" autoCorrect="off" spellCheck={false} /><button type="button" aria-pressed={shown} aria-controls="password" aria-label={shown ? "পাসওয়ার্ড লুকান" : "পাসওয়ার্ড দেখান"} onClick={() => setShown(!shown)}>{shown ? "লুকান" : "দেখান"}</button></div></div><button className="btn" disabled={busy}>লগইন</button><Say r={r} /></form>;
+  return <form action={act} className="stack"><Secret name="password" label="পাসওয়ার্ড" auto="current-password" /><button className="btn" disabled={busy}>লগইন</button><Say r={r} /></form>;
+}
+export function PasswordForm() {
+  const [done, setDone] = useState(0);
+  return <EditForm id="site" button="পাসওয়ার্ড বদলান" action={async (f) => { const r = await savePassword(f); if (r.ok) setDone(done + 1); return r; }}><div className="stack narrow-form" key={done}><Secret name="current" label="বর্তমান পাসওয়ার্ড" auto="current-password" /><Secret name="next" label="নতুন পাসওয়ার্ড, অন্তত ১০ অক্ষর" auto="new-password" /><Secret name="again" label="নতুন পাসওয়ার্ড আবার লিখুন" auto="new-password" /></div></EditForm>;
+}
+export function Portrait({ k, label, src }: { k: string; label: string; src: string }) {
+  const [r, setR] = useState<Result>({});
+  const send = async (f?: File) => {
+    if (!f) return;
+    try { const form = new FormData(); form.set("key", k); form.set("photo", await shrink(f, true), "photo.jpg"); setR(await savePortrait(form)); }
+    catch { setR({ error: "ছবিটি পড়া যায়নি।" }); }
+  };
+  return <div className="portrait"><img src={src} alt="" width={96} height={96} /><div><b>{label}</b><label className="field"><span>নতুন ছবি বাছুন</span><input type="file" accept="image/*" onChange={(e) => { void send(e.target.files?.[0]); e.target.value = ""; }} /></label><Say r={r} /></div></div>;
 }
 
 export function LocationForm({ id, name, union, lat, lng }: { id: string; name: string; union: string; lat: number | null; lng: number | null }) {
@@ -41,10 +60,14 @@ export function LocationForm({ id, name, union, lat, lng }: { id: string; name: 
 }
 
 /** Shrinks the photo in the browser, which also removes GPS and camera details from it. */
-async function shrink(file: File): Promise<Blob> {
+async function shrink(file: File, portrait = false): Promise<Blob> {
   const bmp = await createImageBitmap(file), k = Math.min(1, 1280 / Math.max(bmp.width, bmp.height));
-  const c = document.createElement("canvas"); c.width = Math.round(bmp.width * k); c.height = Math.round(bmp.height * k);
-  c.getContext("2d")!.drawImage(bmp, 0, 0, c.width, c.height);
+  const c = document.createElement("canvas"); c.width = portrait ? 720 : Math.round(bmp.width * k); c.height = portrait ? 900 : Math.round(bmp.height * k);
+  const g = c.getContext("2d")!; g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height);
+  if (portrait) { // 4:5, from the upper middle, where the face usually is
+    const w = Math.min(bmp.width, bmp.height * 0.8), h = w * 1.25;
+    g.drawImage(bmp, (bmp.width - w) / 2, (bmp.height - h) * 0.2, w, h, 0, 0, 720, 900);
+  } else g.drawImage(bmp, 0, 0, c.width, c.height);
   return new Promise((ok, no) => c.toBlob((b) => (b ? ok(b) : no()), "image/jpeg", 0.78));
 }
 export function PhotoUpload({ id, sections }: { id: string; sections: string[][] }) {

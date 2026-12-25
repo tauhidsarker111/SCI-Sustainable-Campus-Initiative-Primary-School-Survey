@@ -13,7 +13,10 @@ export default function EditForm({ action, id, button = "সংরক্ষণ �
       const data = new FormData(e.currentTarget);
       start(async () => {
         try { const x = await action(data); setR(x ?? {}); if (x?.ok) setDirty(false); }
-        catch { setR({ error: "সংরক্ষণ হয়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।" }); }
+        catch (e) {
+          if (String((e as { digest?: string })?.digest).startsWith("NEXT_REDIRECT")) throw e; // the server is opening another page
+          setR({ error: "সংরক্ষণ হয়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।" });
+        }
       });
     }}>
       <input type="hidden" name="id" value={id} />
