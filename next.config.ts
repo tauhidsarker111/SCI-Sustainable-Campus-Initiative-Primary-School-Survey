@@ -6,9 +6,9 @@ if (process.env.VERCEL && process.env.NODE_ENV === "production") {
   const problems = [
     !/^(libsql|turso|https):\/\//.test(value("TURSO_DATABASE_URL")) && "TURSO_DATABASE_URL is missing or does not start with libsql://",
     !/^eyJ[\w.-]+$/.test(value("TURSO_AUTH_TOKEN")) && "TURSO_AUTH_TOKEN is missing or not a complete token",
-    value("ADMIN_PASSWORD").length < 10 && "ADMIN_PASSWORD is missing or shorter than 10 characters",
   ].filter(Boolean);
   if (problems.length) throw new Error(`Vercel > Settings > Environment Variables: ${problems.join("; ")}. Fix this, then Redeploy.`);
+  if (value("ADMIN_PASSWORD").length < 10) console.warn("ADMIN_PASSWORD is missing or shorter than 10 characters: /admin login stays closed.");
 }
 
 const config: NextConfig = {

@@ -8,6 +8,15 @@ const schema = await readFile(new URL("../lib/schema.sql", import.meta.url), "ut
 const schools = JSON.parse(await readFile(new URL("../data/schools.json", import.meta.url), "utf8"));
 await db.executeMultiple(schema);
 
+// Vercel runs this with --if-needed on every deploy: a full database is left alone.
+if (process.argv.includes("--if-needed")) {
+  const sum = (f) => schools.reduce((n, s) => n + f(s), 0);
+  const want = [schools.length, sum((s) => Object.keys(s.answers).length), sum((s) => s.needs.length), sum((s) => s.notes.length)];
+  const { rows } = await db.execute("SELECT (SELECT count(*) FROM schools) a, (SELECT count(*) FROM answers) b, (SELECT count(*) FROM needs) c, (SELECT count(*) FROM notes) d");
+  const have = [rows[0].a, rows[0].b, rows[0].c, rows[0].d].map(Number);
+  if (have.every((n, i) => n >= want[i])) { console.log(`Database already has ${have[0]} schools, nothing to load.`); db.close(); process.exit(0); }
+}
+
 const statements = [];
 for (const s of schools) {
   const { id, name, union, emis, lat, lng, loc, answers, needs, notes, ...data } = s;
