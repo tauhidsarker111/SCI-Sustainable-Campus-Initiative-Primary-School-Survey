@@ -283,7 +283,6 @@ Defined in [`lib/schema.sql`](lib/schema.sql).
 ## Known limits
 
 - Answers are what each school reported. They have not all been checked on site.
-- 111 of the 129 schools have the survey's own GPS position. In the original data 13 positions came from a web search, 1 is approximate and 4 are missing. `/about` shows the current list.
 - Union boundaries are simplified and are not legal boundaries.
 - There is one shared admin password, so the history shows what changed but not who changed it.
 - Vercel's free Hobby plan is for personal, non-commercial use. Check the terms before treating the site as an official government service.
