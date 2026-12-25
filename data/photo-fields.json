@@ -1,0 +1,2113 @@
+{
+"schoolIdField": "section_a/survey_id_manual",
+"fields": {
+"section_c/c01/c01_photo_1": {
+"section": "3",
+"question": "3-Q1"
+},
+"section_c/c01/c01_photo_2": {
+"section": "3",
+"question": "3-Q1"
+},
+"section_c/c01/c01_photo_3": {
+"section": "3",
+"question": "3-Q1"
+},
+"section_c/c02/c02_photo_1": {
+"section": "3",
+"question": "3-Q2"
+},
+"section_c/c02/c02_photo_2": {
+"section": "3",
+"question": "3-Q2"
+},
+"section_c/c02/c02_photo_3": {
+"section": "3",
+"question": "3-Q2"
+},
+"section_c/c03/c03_photo_1": {
+"section": "3",
+"question": "3-Q3"
+},
+"section_c/c03/c03_photo_2": {
+"section": "3",
+"question": "3-Q3"
+},
+"section_c/c03/c03_photo_3": {
+"section": "3",
+"question": "3-Q3"
+},
+"section_c/c04/c04_photo_1": {
+"section": "3",
+"question": "3-Q4"
+},
+"section_c/c04/c04_photo_2": {
+"section": "3",
+"question": "3-Q4"
+},
+"section_c/c04/c04_photo_3": {
+"section": "3",
+"question": "3-Q4"
+},
+"section_c/c05/c05_photo_1": {
+"section": "3",
+"question": "3-Q5"
+},
+"section_c/c05/c05_photo_2": {
+"section": "3",
+"question": "3-Q5"
+},
+"section_c/c05/c05_photo_3": {
+"section": "3",
+"question": "3-Q5"
+},
+"section_c/c06/c06_photo_1": {
+"section": "3",
+"question": "3-Q6"
+},
+"section_c/c06/c06_photo_2": {
+"section": "3",
+"question": "3-Q6"
+},
+"section_c/c06/c06_photo_3": {
+"section": "3",
+"question": "3-Q6"
+},
+"section_c/c07/c07_photo_1": {
+"section": "3",
+"question": "3-Q7"
+},
+"section_c/c07/c07_photo_2": {
+"section": "3",
+"question": "3-Q7"
+},
+"section_c/c07/c07_photo_3": {
+"section": "3",
+"question": "3-Q7"
+},
+"section_c/c08/c08_photo_1": {
+"section": "3",
+"question": "3-Q8"
+},
+"section_c/c08/c08_photo_2": {
+"section": "3",
+"question": "3-Q8"
+},
+"section_c/c08/c08_photo_3": {
+"section": "3",
+"question": "3-Q8"
+},
+"section_c/c09/c09_photo_1": {
+"section": "3",
+"question": "3-Q9"
+},
+"section_c/c09/c09_photo_2": {
+"section": "3",
+"question": "3-Q9"
+},
+"section_c/c09/c09_photo_3": {
+"section": "3",
+"question": "3-Q9"
+},
+"section_c/c10/c10_photo_1": {
+"section": "3",
+"question": "3-Q10"
+},
+"section_c/c10/c10_photo_2": {
+"section": "3",
+"question": "3-Q10"
+},
+"section_c/c10/c10_photo_3": {
+"section": "3",
+"question": "3-Q10"
+},
+"section_c/c11/c11_photo_1": {
+"section": "3",
+"question": "3-Q11"
+},
+"section_c/c11/c11_photo_2": {
+"section": "3",
+"question": "3-Q11"
+},
+"section_c/c11/c11_photo_3": {
+"section": "3",
+"question": "3-Q11"
+},
+"section_c/c12/c12_photo_1": {
+"section": "3",
+"question": "3-Q12"
+},
+"section_c/c12/c12_photo_2": {
+"section": "3",
+"question": "3-Q12"
+},
+"section_c/c12/c12_photo_3": {
+"section": "3",
+"question": "3-Q12"
+},
+"section_c/c13/c13_photo_1": {
+"section": "3",
+"question": "3-Q13"
+},
+"section_c/c13/c13_photo_2": {
+"section": "3",
+"question": "3-Q13"
+},
+"section_c/c13/c13_photo_3": {
+"section": "3",
+"question": "3-Q13"
+},
+"section_c/c14/c14_photo_1": {
+"section": "3",
+"question": "3-Q14"
+},
+"section_c/c14/c14_photo_2": {
+"section": "3",
+"question": "3-Q14"
+},
+"section_c/c14/c14_photo_3": {
+"section": "3",
+"question": "3-Q14"
+},
+"section_c/c15/c15_photo_1": {
+"section": "3",
+"question": "3-Q15"
+},
+"section_c/c15/c15_photo_2": {
+"section": "3",
+"question": "3-Q15"
+},
+"section_c/c15/c15_photo_3": {
+"section": "3",
+"question": "3-Q15"
+},
+"section_c/c16/c16_photo_1": {
+"section": "3",
+"question": "3-Q16"
+},
+"section_c/c16/c16_photo_2": {
+"section": "3",
+"question": "3-Q16"
+},
+"section_c/c16/c16_photo_3": {
+"section": "3",
+"question": "3-Q16"
+},
+"section_c/c17/c17_photo_1": {
+"section": "3",
+"question": "3-Q17"
+},
+"section_c/c17/c17_photo_2": {
+"section": "3",
+"question": "3-Q17"
+},
+"section_c/c17/c17_photo_3": {
+"section": "3",
+"question": "3-Q17"
+},
+"section_c/c18/c18_photo_1": {
+"section": "3",
+"question": "3-Q18"
+},
+"section_c/c18/c18_photo_2": {
+"section": "3",
+"question": "3-Q18"
+},
+"section_c/c18/c18_photo_3": {
+"section": "3",
+"question": "3-Q18"
+},
+"c_summary/c_section_photo": {
+"section": "3.1",
+"question": null
+},
+"section_d/d01/d01_photo_1": {
+"section": "4",
+"question": "4-Q1"
+},
+"section_d/d01/d01_photo_2": {
+"section": "4",
+"question": "4-Q1"
+},
+"section_d/d01/d01_photo_3": {
+"section": "4",
+"question": "4-Q1"
+},
+"section_d/d02/d02_photo_1": {
+"section": "4",
+"question": "4-Q2"
+},
+"section_d/d02/d02_photo_2": {
+"section": "4",
+"question": "4-Q2"
+},
+"section_d/d02/d02_photo_3": {
+"section": "4",
+"question": "4-Q2"
+},
+"section_d/d03/d03_photo_1": {
+"section": "4",
+"question": "4-Q3"
+},
+"section_d/d03/d03_photo_2": {
+"section": "4",
+"question": "4-Q3"
+},
+"section_d/d03/d03_photo_3": {
+"section": "4",
+"question": "4-Q3"
+},
+"section_d/d04/d04_photo_1": {
+"section": "4",
+"question": "4-Q4"
+},
+"section_d/d04/d04_photo_2": {
+"section": "4",
+"question": "4-Q4"
+},
+"section_d/d04/d04_photo_3": {
+"section": "4",
+"question": "4-Q4"
+},
+"section_d/d05/d05_photo_1": {
+"section": "4",
+"question": "4-Q5"
+},
+"section_d/d05/d05_photo_2": {
+"section": "4",
+"question": "4-Q5"
+},
+"section_d/d05/d05_photo_3": {
+"section": "4",
+"question": "4-Q5"
+},
+"section_d/d06/d06_photo_1": {
+"section": "4",
+"question": "4-Q6"
+},
+"section_d/d06/d06_photo_2": {
+"section": "4",
+"question": "4-Q6"
+},
+"section_d/d06/d06_photo_3": {
+"section": "4",
+"question": "4-Q6"
+},
+"section_d/d07/d07_photo_1": {
+"section": "4",
+"question": "4-Q7"
+},
+"section_d/d07/d07_photo_2": {
+"section": "4",
+"question": "4-Q7"
+},
+"section_d/d07/d07_photo_3": {
+"section": "4",
+"question": "4-Q7"
+},
+"section_d/d08/d08_photo_1": {
+"section": "4",
+"question": "4-Q8"
+},
+"section_d/d08/d08_photo_2": {
+"section": "4",
+"question": "4-Q8"
+},
+"section_d/d08/d08_photo_3": {
+"section": "4",
+"question": "4-Q8"
+},
+"section_d/d09/d09_photo_1": {
+"section": "4",
+"question": "4-Q9"
+},
+"section_d/d09/d09_photo_2": {
+"section": "4",
+"question": "4-Q9"
+},
+"section_d/d09/d09_photo_3": {
+"section": "4",
+"question": "4-Q9"
+},
+"section_d/d10/d10_photo_1": {
+"section": "4",
+"question": "4-Q10"
+},
+"section_d/d10/d10_photo_2": {
+"section": "4",
+"question": "4-Q10"
+},
+"section_d/d10/d10_photo_3": {
+"section": "4",
+"question": "4-Q10"
+},
+"section_d/d11/d11_photo_1": {
+"section": "4",
+"question": "4-Q11"
+},
+"section_d/d11/d11_photo_2": {
+"section": "4",
+"question": "4-Q11"
+},
+"section_d/d11/d11_photo_3": {
+"section": "4",
+"question": "4-Q11"
+},
+"section_d/d12/d12_photo_1": {
+"section": "4",
+"question": "4-Q12"
+},
+"section_d/d12/d12_photo_2": {
+"section": "4",
+"question": "4-Q12"
+},
+"section_d/d12/d12_photo_3": {
+"section": "4",
+"question": "4-Q12"
+},
+"section_d/d13/d13_photo_1": {
+"section": "4",
+"question": "4-Q13"
+},
+"section_d/d13/d13_photo_2": {
+"section": "4",
+"question": "4-Q13"
+},
+"section_d/d13/d13_photo_3": {
+"section": "4",
+"question": "4-Q13"
+},
+"section_d/d14/d14_photo_1": {
+"section": "4",
+"question": "4-Q14"
+},
+"section_d/d14/d14_photo_2": {
+"section": "4",
+"question": "4-Q14"
+},
+"section_d/d14/d14_photo_3": {
+"section": "4",
+"question": "4-Q14"
+},
+"section_d/d15/d15_photo_1": {
+"section": "4",
+"question": "4-Q15"
+},
+"section_d/d15/d15_photo_2": {
+"section": "4",
+"question": "4-Q15"
+},
+"section_d/d15/d15_photo_3": {
+"section": "4",
+"question": "4-Q15"
+},
+"section_d/d16/d16_photo_1": {
+"section": "4",
+"question": "4-Q16"
+},
+"section_d/d16/d16_photo_2": {
+"section": "4",
+"question": "4-Q16"
+},
+"section_d/d16/d16_photo_3": {
+"section": "4",
+"question": "4-Q16"
+},
+"section_d/d17/d17_photo_1": {
+"section": "4",
+"question": "4-Q17"
+},
+"section_d/d17/d17_photo_2": {
+"section": "4",
+"question": "4-Q17"
+},
+"section_d/d17/d17_photo_3": {
+"section": "4",
+"question": "4-Q17"
+},
+"section_d/d18/d18_photo_1": {
+"section": "4",
+"question": "4-Q18"
+},
+"section_d/d18/d18_photo_2": {
+"section": "4",
+"question": "4-Q18"
+},
+"section_d/d18/d18_photo_3": {
+"section": "4",
+"question": "4-Q18"
+},
+"section_d/d19/d19_photo_1": {
+"section": "4",
+"question": "4-Q19"
+},
+"section_d/d19/d19_photo_2": {
+"section": "4",
+"question": "4-Q19"
+},
+"section_d/d19/d19_photo_3": {
+"section": "4",
+"question": "4-Q19"
+},
+"d_summary/d_section_photo": {
+"section": "4.1",
+"question": null
+},
+"section_e/e01/e01_photo_1": {
+"section": "5",
+"question": "5-Q1"
+},
+"section_e/e01/e01_photo_2": {
+"section": "5",
+"question": "5-Q1"
+},
+"section_e/e01/e01_photo_3": {
+"section": "5",
+"question": "5-Q1"
+},
+"section_e/e02/e02_photo_1": {
+"section": "5",
+"question": "5-Q2"
+},
+"section_e/e02/e02_photo_2": {
+"section": "5",
+"question": "5-Q2"
+},
+"section_e/e02/e02_photo_3": {
+"section": "5",
+"question": "5-Q2"
+},
+"section_e/e03/e03_photo_1": {
+"section": "5",
+"question": "5-Q3"
+},
+"section_e/e03/e03_photo_2": {
+"section": "5",
+"question": "5-Q3"
+},
+"section_e/e03/e03_photo_3": {
+"section": "5",
+"question": "5-Q3"
+},
+"section_e/e04/e04_photo_1": {
+"section": "5",
+"question": "5-Q4"
+},
+"section_e/e04/e04_photo_2": {
+"section": "5",
+"question": "5-Q4"
+},
+"section_e/e04/e04_photo_3": {
+"section": "5",
+"question": "5-Q4"
+},
+"section_e/e05/e05_photo_1": {
+"section": "5",
+"question": "5-Q5"
+},
+"section_e/e05/e05_photo_2": {
+"section": "5",
+"question": "5-Q5"
+},
+"section_e/e05/e05_photo_3": {
+"section": "5",
+"question": "5-Q5"
+},
+"section_e/e06/e06_photo_1": {
+"section": "5",
+"question": "5-Q6"
+},
+"section_e/e06/e06_photo_2": {
+"section": "5",
+"question": "5-Q6"
+},
+"section_e/e06/e06_photo_3": {
+"section": "5",
+"question": "5-Q6"
+},
+"section_e/e07/e07_photo_1": {
+"section": "5",
+"question": "5-Q7"
+},
+"section_e/e07/e07_photo_2": {
+"section": "5",
+"question": "5-Q7"
+},
+"section_e/e07/e07_photo_3": {
+"section": "5",
+"question": "5-Q7"
+},
+"section_e/e08/e08_photo_1": {
+"section": "5",
+"question": "5-Q8"
+},
+"section_e/e08/e08_photo_2": {
+"section": "5",
+"question": "5-Q8"
+},
+"section_e/e08/e08_photo_3": {
+"section": "5",
+"question": "5-Q8"
+},
+"section_e/e09/e09_photo_1": {
+"section": "5",
+"question": "5-Q9"
+},
+"section_e/e09/e09_photo_2": {
+"section": "5",
+"question": "5-Q9"
+},
+"section_e/e09/e09_photo_3": {
+"section": "5",
+"question": "5-Q9"
+},
+"section_e/e10/e10_photo_1": {
+"section": "5",
+"question": "5-Q10"
+},
+"section_e/e10/e10_photo_2": {
+"section": "5",
+"question": "5-Q10"
+},
+"section_e/e10/e10_photo_3": {
+"section": "5",
+"question": "5-Q10"
+},
+"section_e/e11/e11_photo_1": {
+"section": "5",
+"question": "5-Q11"
+},
+"section_e/e11/e11_photo_2": {
+"section": "5",
+"question": "5-Q11"
+},
+"section_e/e11/e11_photo_3": {
+"section": "5",
+"question": "5-Q11"
+},
+"section_e/e12/e12_photo_1": {
+"section": "5",
+"question": "5-Q12"
+},
+"section_e/e12/e12_photo_2": {
+"section": "5",
+"question": "5-Q12"
+},
+"section_e/e12/e12_photo_3": {
+"section": "5",
+"question": "5-Q12"
+},
+"section_e/e13/e13_photo_1": {
+"section": "5",
+"question": "5-Q13"
+},
+"section_e/e13/e13_photo_2": {
+"section": "5",
+"question": "5-Q13"
+},
+"section_e/e13/e13_photo_3": {
+"section": "5",
+"question": "5-Q13"
+},
+"section_e/e14/e14_photo_1": {
+"section": "5",
+"question": "5-Q14"
+},
+"section_e/e14/e14_photo_2": {
+"section": "5",
+"question": "5-Q14"
+},
+"section_e/e14/e14_photo_3": {
+"section": "5",
+"question": "5-Q14"
+},
+"section_e/e15/e15_photo_1": {
+"section": "5",
+"question": "5-Q15"
+},
+"section_e/e15/e15_photo_2": {
+"section": "5",
+"question": "5-Q15"
+},
+"section_e/e15/e15_photo_3": {
+"section": "5",
+"question": "5-Q15"
+},
+"section_e/e16/e16_photo_1": {
+"section": "5",
+"question": "5-Q16"
+},
+"section_e/e16/e16_photo_2": {
+"section": "5",
+"question": "5-Q16"
+},
+"section_e/e16/e16_photo_3": {
+"section": "5",
+"question": "5-Q16"
+},
+"section_e/e17/e17_photo_1": {
+"section": "5",
+"question": "5-Q17"
+},
+"section_e/e17/e17_photo_2": {
+"section": "5",
+"question": "5-Q17"
+},
+"section_e/e17/e17_photo_3": {
+"section": "5",
+"question": "5-Q17"
+},
+"section_e/e18/e18_photo_1": {
+"section": "5",
+"question": "5-Q18"
+},
+"section_e/e18/e18_photo_2": {
+"section": "5",
+"question": "5-Q18"
+},
+"section_e/e18/e18_photo_3": {
+"section": "5",
+"question": "5-Q18"
+},
+"e_summary/e_section_photo": {
+"section": "5.1",
+"question": null
+},
+"section_f/f01/f01_photo_1": {
+"section": "6",
+"question": "6-Q1"
+},
+"section_f/f01/f01_photo_2": {
+"section": "6",
+"question": "6-Q1"
+},
+"section_f/f01/f01_photo_3": {
+"section": "6",
+"question": "6-Q1"
+},
+"section_f/f02/f02_photo_1": {
+"section": "6",
+"question": "6-Q2"
+},
+"section_f/f02/f02_photo_2": {
+"section": "6",
+"question": "6-Q2"
+},
+"section_f/f02/f02_photo_3": {
+"section": "6",
+"question": "6-Q2"
+},
+"section_f/f03/f03_photo_1": {
+"section": "6",
+"question": "6-Q3"
+},
+"section_f/f03/f03_photo_2": {
+"section": "6",
+"question": "6-Q3"
+},
+"section_f/f03/f03_photo_3": {
+"section": "6",
+"question": "6-Q3"
+},
+"section_f/f04/f04_photo_1": {
+"section": "6",
+"question": "6-Q4"
+},
+"section_f/f04/f04_photo_2": {
+"section": "6",
+"question": "6-Q4"
+},
+"section_f/f04/f04_photo_3": {
+"section": "6",
+"question": "6-Q4"
+},
+"section_f/f05/f05_photo_1": {
+"section": "6",
+"question": "6-Q5"
+},
+"section_f/f05/f05_photo_2": {
+"section": "6",
+"question": "6-Q5"
+},
+"section_f/f05/f05_photo_3": {
+"section": "6",
+"question": "6-Q5"
+},
+"section_f/f06/f06_photo_1": {
+"section": "6",
+"question": "6-Q6"
+},
+"section_f/f06/f06_photo_2": {
+"section": "6",
+"question": "6-Q6"
+},
+"section_f/f06/f06_photo_3": {
+"section": "6",
+"question": "6-Q6"
+},
+"section_f/f07/f07_photo_1": {
+"section": "6",
+"question": "6-Q7"
+},
+"section_f/f07/f07_photo_2": {
+"section": "6",
+"question": "6-Q7"
+},
+"section_f/f07/f07_photo_3": {
+"section": "6",
+"question": "6-Q7"
+},
+"section_f/f08/f08_photo_1": {
+"section": "6",
+"question": "6-Q8"
+},
+"section_f/f08/f08_photo_2": {
+"section": "6",
+"question": "6-Q8"
+},
+"section_f/f08/f08_photo_3": {
+"section": "6",
+"question": "6-Q8"
+},
+"section_f/f09/f09_photo_1": {
+"section": "6",
+"question": "6-Q9"
+},
+"section_f/f09/f09_photo_2": {
+"section": "6",
+"question": "6-Q9"
+},
+"section_f/f09/f09_photo_3": {
+"section": "6",
+"question": "6-Q9"
+},
+"section_f/f10/f10_photo_1": {
+"section": "6",
+"question": "6-Q10"
+},
+"section_f/f10/f10_photo_2": {
+"section": "6",
+"question": "6-Q10"
+},
+"section_f/f10/f10_photo_3": {
+"section": "6",
+"question": "6-Q10"
+},
+"section_f/f11/f11_photo_1": {
+"section": "6",
+"question": "6-Q11"
+},
+"section_f/f11/f11_photo_2": {
+"section": "6",
+"question": "6-Q11"
+},
+"section_f/f11/f11_photo_3": {
+"section": "6",
+"question": "6-Q11"
+},
+"section_f/f12/f12_photo_1": {
+"section": "6",
+"question": "6-Q12"
+},
+"section_f/f12/f12_photo_2": {
+"section": "6",
+"question": "6-Q12"
+},
+"section_f/f12/f12_photo_3": {
+"section": "6",
+"question": "6-Q12"
+},
+"section_f/f13/f13_photo_1": {
+"section": "6",
+"question": "6-Q13"
+},
+"section_f/f13/f13_photo_2": {
+"section": "6",
+"question": "6-Q13"
+},
+"section_f/f13/f13_photo_3": {
+"section": "6",
+"question": "6-Q13"
+},
+"section_f/f14/f14_photo_1": {
+"section": "6",
+"question": "6-Q14"
+},
+"section_f/f14/f14_photo_2": {
+"section": "6",
+"question": "6-Q14"
+},
+"section_f/f14/f14_photo_3": {
+"section": "6",
+"question": "6-Q14"
+},
+"section_f/f15/f15_photo_1": {
+"section": "6",
+"question": "6-Q15"
+},
+"section_f/f15/f15_photo_2": {
+"section": "6",
+"question": "6-Q15"
+},
+"section_f/f15/f15_photo_3": {
+"section": "6",
+"question": "6-Q15"
+},
+"section_f/f16/f16_photo_1": {
+"section": "6",
+"question": "6-Q16"
+},
+"section_f/f16/f16_photo_2": {
+"section": "6",
+"question": "6-Q16"
+},
+"section_f/f16/f16_photo_3": {
+"section": "6",
+"question": "6-Q16"
+},
+"section_f/f17/f17_photo_1": {
+"section": "6",
+"question": "6-Q17"
+},
+"section_f/f17/f17_photo_2": {
+"section": "6",
+"question": "6-Q17"
+},
+"section_f/f17/f17_photo_3": {
+"section": "6",
+"question": "6-Q17"
+},
+"section_f/f18/f18_photo_1": {
+"section": "6",
+"question": "6-Q18"
+},
+"section_f/f18/f18_photo_2": {
+"section": "6",
+"question": "6-Q18"
+},
+"section_f/f18/f18_photo_3": {
+"section": "6",
+"question": "6-Q18"
+},
+"section_f/f19/f19_photo_1": {
+"section": "6",
+"question": "6-Q19"
+},
+"section_f/f19/f19_photo_2": {
+"section": "6",
+"question": "6-Q19"
+},
+"section_f/f19/f19_photo_3": {
+"section": "6",
+"question": "6-Q19"
+},
+"section_f/f20/f20_photo_1": {
+"section": "6",
+"question": "6-Q20"
+},
+"f_summary/f_section_photo": {
+"section": "6.1",
+"question": null
+},
+"section_g/g01/g01_photo_1": {
+"section": "7",
+"question": "7-Q1"
+},
+"section_g/g01/g01_photo_2": {
+"section": "7",
+"question": "7-Q1"
+},
+"section_g/g01/g01_photo_3": {
+"section": "7",
+"question": "7-Q1"
+},
+"section_g/g02/g02_photo_1": {
+"section": "7",
+"question": "7-Q2"
+},
+"section_g/g02/g02_photo_2": {
+"section": "7",
+"question": "7-Q2"
+},
+"section_g/g02/g02_photo_3": {
+"section": "7",
+"question": "7-Q2"
+},
+"section_g/g03/g03_photo_1": {
+"section": "7",
+"question": "7-Q3"
+},
+"section_g/g03/g03_photo_2": {
+"section": "7",
+"question": "7-Q3"
+},
+"section_g/g03/g03_photo_3": {
+"section": "7",
+"question": "7-Q3"
+},
+"section_g/g04/g04_photo_1": {
+"section": "7",
+"question": "7-Q4"
+},
+"section_g/g04/g04_photo_2": {
+"section": "7",
+"question": "7-Q4"
+},
+"section_g/g04/g04_photo_3": {
+"section": "7",
+"question": "7-Q4"
+},
+"section_g/g05/g05_photo_1": {
+"section": "7",
+"question": "7-Q5"
+},
+"section_g/g05/g05_photo_2": {
+"section": "7",
+"question": "7-Q5"
+},
+"section_g/g05/g05_photo_3": {
+"section": "7",
+"question": "7-Q5"
+},
+"section_g/g06/g06_photo_1": {
+"section": "7",
+"question": "7-Q6"
+},
+"section_g/g06/g06_photo_2": {
+"section": "7",
+"question": "7-Q6"
+},
+"section_g/g06/g06_photo_3": {
+"section": "7",
+"question": "7-Q6"
+},
+"section_g/g07/g07_photo_1": {
+"section": "7",
+"question": "7-Q7"
+},
+"section_g/g07/g07_photo_2": {
+"section": "7",
+"question": "7-Q7"
+},
+"section_g/g07/g07_photo_3": {
+"section": "7",
+"question": "7-Q7"
+},
+"section_g/g08/g08_photo_1": {
+"section": "7",
+"question": "7-Q8"
+},
+"section_g/g08/g08_photo_2": {
+"section": "7",
+"question": "7-Q8"
+},
+"section_g/g08/g08_photo_3": {
+"section": "7",
+"question": "7-Q8"
+},
+"section_g/g09/g09_photo_1": {
+"section": "7",
+"question": "7-Q9"
+},
+"section_g/g09/g09_photo_2": {
+"section": "7",
+"question": "7-Q9"
+},
+"section_g/g09/g09_photo_3": {
+"section": "7",
+"question": "7-Q9"
+},
+"section_g/g10/g10_photo_1": {
+"section": "7",
+"question": "7-Q10"
+},
+"section_g/g10/g10_photo_2": {
+"section": "7",
+"question": "7-Q10"
+},
+"section_g/g10/g10_photo_3": {
+"section": "7",
+"question": "7-Q10"
+},
+"section_g/g11/g11_photo_1": {
+"section": "7",
+"question": "7-Q11"
+},
+"section_g/g11/g11_photo_2": {
+"section": "7",
+"question": "7-Q11"
+},
+"section_g/g11/g11_photo_3": {
+"section": "7",
+"question": "7-Q11"
+},
+"section_g/g12/g12_photo_1": {
+"section": "7",
+"question": "7-Q12"
+},
+"section_g/g12/g12_photo_2": {
+"section": "7",
+"question": "7-Q12"
+},
+"section_g/g12/g12_photo_3": {
+"section": "7",
+"question": "7-Q12"
+},
+"section_g/g13/g13_photo_1": {
+"section": "7",
+"question": "7-Q13"
+},
+"section_g/g13/g13_photo_2": {
+"section": "7",
+"question": "7-Q13"
+},
+"section_g/g13/g13_photo_3": {
+"section": "7",
+"question": "7-Q13"
+},
+"section_g/g14/g14_photo_1": {
+"section": "7",
+"question": "7-Q14"
+},
+"section_g/g14/g14_photo_2": {
+"section": "7",
+"question": "7-Q14"
+},
+"section_g/g14/g14_photo_3": {
+"section": "7",
+"question": "7-Q14"
+},
+"section_g/g15/g15_photo_1": {
+"section": "7",
+"question": "7-Q15"
+},
+"section_g/g15/g15_photo_2": {
+"section": "7",
+"question": "7-Q15"
+},
+"section_g/g15/g15_photo_3": {
+"section": "7",
+"question": "7-Q15"
+},
+"section_g/g16_electricity/g16_electricity_photo_1": {
+"section": "7",
+"question": "7-Q16"
+},
+"section_g/g16_electricity/g16_electricity_photo_2": {
+"section": "7",
+"question": "7-Q16"
+},
+"section_g/g16_electricity/g16_electricity_photo_3": {
+"section": "7",
+"question": "7-Q16"
+},
+"section_g/g16/g16_photo_1": {
+"section": "7",
+"question": "7-Q17"
+},
+"section_g/g16/g16_photo_2": {
+"section": "7",
+"question": "7-Q17"
+},
+"section_g/g16/g16_photo_3": {
+"section": "7",
+"question": "7-Q17"
+},
+"section_g/g17/g17_photo_1": {
+"section": "7",
+"question": "7-Q18"
+},
+"section_g/g17/g17_photo_2": {
+"section": "7",
+"question": "7-Q18"
+},
+"section_g/g17/g17_photo_3": {
+"section": "7",
+"question": "7-Q18"
+},
+"section_g/g18/g18_photo_1": {
+"section": "7",
+"question": "7-Q19"
+},
+"section_g/g18/g18_photo_2": {
+"section": "7",
+"question": "7-Q19"
+},
+"section_g/g18/g18_photo_3": {
+"section": "7",
+"question": "7-Q19"
+},
+"g_summary/g_section_photo": {
+"section": "7.1",
+"question": null
+},
+"section_h/h01/h01_photo_1": {
+"section": "8",
+"question": "8-Q1"
+},
+"section_h/h01/h01_photo_2": {
+"section": "8",
+"question": "8-Q1"
+},
+"section_h/h01/h01_photo_3": {
+"section": "8",
+"question": "8-Q1"
+},
+"section_h/h02/h02_photo_1": {
+"section": "8",
+"question": "8-Q2"
+},
+"section_h/h02/h02_photo_2": {
+"section": "8",
+"question": "8-Q2"
+},
+"section_h/h02/h02_photo_3": {
+"section": "8",
+"question": "8-Q2"
+},
+"section_h/h03/h03_photo_1": {
+"section": "8",
+"question": "8-Q3"
+},
+"section_h/h03/h03_photo_2": {
+"section": "8",
+"question": "8-Q3"
+},
+"section_h/h03/h03_photo_3": {
+"section": "8",
+"question": "8-Q3"
+},
+"section_h/h04/h04_photo_1": {
+"section": "8",
+"question": "8-Q4"
+},
+"section_h/h04/h04_photo_2": {
+"section": "8",
+"question": "8-Q4"
+},
+"section_h/h04/h04_photo_3": {
+"section": "8",
+"question": "8-Q4"
+},
+"section_h/h05/h05_photo_1": {
+"section": "8",
+"question": "8-Q5"
+},
+"section_h/h05/h05_photo_2": {
+"section": "8",
+"question": "8-Q5"
+},
+"section_h/h05/h05_photo_3": {
+"section": "8",
+"question": "8-Q5"
+},
+"section_h/h06/h06_photo_1": {
+"section": "8",
+"question": "8-Q6"
+},
+"section_h/h06/h06_photo_2": {
+"section": "8",
+"question": "8-Q6"
+},
+"section_h/h06/h06_photo_3": {
+"section": "8",
+"question": "8-Q6"
+},
+"section_h/h07/h07_photo_1": {
+"section": "8",
+"question": "8-Q7"
+},
+"section_h/h07/h07_photo_2": {
+"section": "8",
+"question": "8-Q7"
+},
+"section_h/h07/h07_photo_3": {
+"section": "8",
+"question": "8-Q7"
+},
+"section_h/h08/h08_photo_1": {
+"section": "8",
+"question": "8-Q8"
+},
+"section_h/h08/h08_photo_2": {
+"section": "8",
+"question": "8-Q8"
+},
+"section_h/h08/h08_photo_3": {
+"section": "8",
+"question": "8-Q8"
+},
+"section_h/h09/h09_photo_1": {
+"section": "8",
+"question": "8-Q9"
+},
+"section_h/h09/h09_photo_2": {
+"section": "8",
+"question": "8-Q9"
+},
+"section_h/h09/h09_photo_3": {
+"section": "8",
+"question": "8-Q9"
+},
+"section_h/h10/h10_photo_1": {
+"section": "8",
+"question": "8-Q10"
+},
+"section_h/h10/h10_photo_2": {
+"section": "8",
+"question": "8-Q10"
+},
+"section_h/h10/h10_photo_3": {
+"section": "8",
+"question": "8-Q10"
+},
+"section_h/h11/h11_photo_1": {
+"section": "8",
+"question": "8-Q11"
+},
+"section_h/h11/h11_photo_2": {
+"section": "8",
+"question": "8-Q11"
+},
+"section_h/h11/h11_photo_3": {
+"section": "8",
+"question": "8-Q11"
+},
+"section_h/h12/h12_photo_1": {
+"section": "8",
+"question": "8-Q12"
+},
+"section_h/h12/h12_photo_2": {
+"section": "8",
+"question": "8-Q12"
+},
+"section_h/h12/h12_photo_3": {
+"section": "8",
+"question": "8-Q12"
+},
+"section_h/h13/h13_photo_1": {
+"section": "8",
+"question": "8-Q13"
+},
+"section_h/h13/h13_photo_2": {
+"section": "8",
+"question": "8-Q13"
+},
+"section_h/h13/h13_photo_3": {
+"section": "8",
+"question": "8-Q13"
+},
+"section_h/h14/h14_photo_1": {
+"section": "8",
+"question": "8-Q14"
+},
+"section_h/h14/h14_photo_2": {
+"section": "8",
+"question": "8-Q14"
+},
+"section_h/h14/h14_photo_3": {
+"section": "8",
+"question": "8-Q14"
+},
+"section_h/h15/h15_photo_1": {
+"section": "8",
+"question": "8-Q15"
+},
+"section_h/h15/h15_photo_2": {
+"section": "8",
+"question": "8-Q15"
+},
+"section_h/h15/h15_photo_3": {
+"section": "8",
+"question": "8-Q15"
+},
+"section_h/h16/h16_photo_1": {
+"section": "8",
+"question": "8-Q16"
+},
+"section_h/h16/h16_photo_2": {
+"section": "8",
+"question": "8-Q16"
+},
+"section_h/h16/h16_photo_3": {
+"section": "8",
+"question": "8-Q16"
+},
+"section_h/h17/h17_photo_1": {
+"section": "8",
+"question": "8-Q17"
+},
+"section_h/h17/h17_photo_2": {
+"section": "8",
+"question": "8-Q17"
+},
+"section_h/h17/h17_photo_3": {
+"section": "8",
+"question": "8-Q17"
+},
+"h_summary/h_section_photo": {
+"section": "8.1",
+"question": null
+},
+"section_i/i01/i01_photo_1": {
+"section": "9",
+"question": "9-Q1"
+},
+"section_i/i01/i01_photo_2": {
+"section": "9",
+"question": "9-Q1"
+},
+"section_i/i01/i01_photo_3": {
+"section": "9",
+"question": "9-Q1"
+},
+"section_i/i02/i02_photo_1": {
+"section": "9",
+"question": "9-Q2"
+},
+"section_i/i02/i02_photo_2": {
+"section": "9",
+"question": "9-Q2"
+},
+"section_i/i02/i02_photo_3": {
+"section": "9",
+"question": "9-Q2"
+},
+"section_i/i03/i03_photo_1": {
+"section": "9",
+"question": "9-Q3"
+},
+"section_i/i03/i03_photo_2": {
+"section": "9",
+"question": "9-Q3"
+},
+"section_i/i03/i03_photo_3": {
+"section": "9",
+"question": "9-Q3"
+},
+"section_i/i04/i04_photo_1": {
+"section": "9",
+"question": "9-Q4"
+},
+"section_i/i04/i04_photo_2": {
+"section": "9",
+"question": "9-Q4"
+},
+"section_i/i04/i04_photo_3": {
+"section": "9",
+"question": "9-Q4"
+},
+"section_i/i05/i05_photo_1": {
+"section": "9",
+"question": "9-Q5"
+},
+"section_i/i05/i05_photo_2": {
+"section": "9",
+"question": "9-Q5"
+},
+"section_i/i05/i05_photo_3": {
+"section": "9",
+"question": "9-Q5"
+},
+"section_i/i06/i06_photo_1": {
+"section": "9",
+"question": "9-Q6"
+},
+"section_i/i06/i06_photo_2": {
+"section": "9",
+"question": "9-Q6"
+},
+"section_i/i06/i06_photo_3": {
+"section": "9",
+"question": "9-Q6"
+},
+"section_i/i07/i07_photo_1": {
+"section": "9",
+"question": "9-Q7"
+},
+"section_i/i07/i07_photo_2": {
+"section": "9",
+"question": "9-Q7"
+},
+"section_i/i07/i07_photo_3": {
+"section": "9",
+"question": "9-Q7"
+},
+"section_i/i08/i08_photo_1": {
+"section": "9",
+"question": "9-Q8"
+},
+"section_i/i08/i08_photo_2": {
+"section": "9",
+"question": "9-Q8"
+},
+"section_i/i08/i08_photo_3": {
+"section": "9",
+"question": "9-Q8"
+},
+"section_i/i09/i09_photo_1": {
+"section": "9",
+"question": "9-Q9"
+},
+"section_i/i09/i09_photo_2": {
+"section": "9",
+"question": "9-Q9"
+},
+"section_i/i09/i09_photo_3": {
+"section": "9",
+"question": "9-Q9"
+},
+"section_i/i10/i10_photo_1": {
+"section": "9",
+"question": "9-Q10"
+},
+"section_i/i10/i10_photo_2": {
+"section": "9",
+"question": "9-Q10"
+},
+"section_i/i10/i10_photo_3": {
+"section": "9",
+"question": "9-Q10"
+},
+"section_i/i11/i11_photo_1": {
+"section": "9",
+"question": "9-Q11"
+},
+"section_i/i11/i11_photo_2": {
+"section": "9",
+"question": "9-Q11"
+},
+"section_i/i11/i11_photo_3": {
+"section": "9",
+"question": "9-Q11"
+},
+"section_i/i12/i12_photo_1": {
+"section": "9",
+"question": "9-Q12"
+},
+"section_i/i12/i12_photo_2": {
+"section": "9",
+"question": "9-Q12"
+},
+"section_i/i12/i12_photo_3": {
+"section": "9",
+"question": "9-Q12"
+},
+"section_i/i13/i13_photo_1": {
+"section": "9",
+"question": "9-Q13"
+},
+"section_i/i13/i13_photo_2": {
+"section": "9",
+"question": "9-Q13"
+},
+"section_i/i13/i13_photo_3": {
+"section": "9",
+"question": "9-Q13"
+},
+"section_i/i14/i14_photo_1": {
+"section": "9",
+"question": "9-Q14"
+},
+"section_i/i14/i14_photo_2": {
+"section": "9",
+"question": "9-Q14"
+},
+"section_i/i14/i14_photo_3": {
+"section": "9",
+"question": "9-Q14"
+},
+"section_i/i15/i15_photo_1": {
+"section": "9",
+"question": "9-Q15"
+},
+"section_i/i15/i15_photo_2": {
+"section": "9",
+"question": "9-Q15"
+},
+"section_i/i15/i15_photo_3": {
+"section": "9",
+"question": "9-Q15"
+},
+"section_i/i16/i16_photo_1": {
+"section": "9",
+"question": "9-Q16"
+},
+"section_i/i16/i16_photo_2": {
+"section": "9",
+"question": "9-Q16"
+},
+"section_i/i16/i16_photo_3": {
+"section": "9",
+"question": "9-Q16"
+},
+"section_i2a/i2a01/i2a01_photo_1": {
+"section": "9.2.1",
+"question": "9.2.1-Q1"
+},
+"section_i2a/i2a01/i2a01_photo_2": {
+"section": "9.2.1",
+"question": "9.2.1-Q1"
+},
+"section_i2a/i2a01/i2a01_photo_3": {
+"section": "9.2.1",
+"question": "9.2.1-Q1"
+},
+"section_i2a/i2a02/i2a02_photo_1": {
+"section": "9.2.1",
+"question": "9.2.1-Q2"
+},
+"section_i2a/i2a02/i2a02_photo_2": {
+"section": "9.2.1",
+"question": "9.2.1-Q2"
+},
+"section_i2a/i2a02/i2a02_photo_3": {
+"section": "9.2.1",
+"question": "9.2.1-Q2"
+},
+"section_i3/i3_01/i3_01_photo_1": {
+"section": "9.3",
+"question": "9.3-Q1"
+},
+"section_i3/i3_01/i3_01_photo_2": {
+"section": "9.3",
+"question": "9.3-Q1"
+},
+"section_i3/i3_01/i3_01_photo_3": {
+"section": "9.3",
+"question": "9.3-Q1"
+},
+"section_i3/i3_02/i3_02_photo_1": {
+"section": "9.3",
+"question": "9.3-Q2"
+},
+"section_i3/i3_02/i3_02_photo_2": {
+"section": "9.3",
+"question": "9.3-Q2"
+},
+"section_i3/i3_02/i3_02_photo_3": {
+"section": "9.3",
+"question": "9.3-Q2"
+},
+"section_i3/i3_03/i3_03_photo_1": {
+"section": "9.3",
+"question": "9.3-Q3"
+},
+"section_i3/i3_03/i3_03_photo_2": {
+"section": "9.3",
+"question": "9.3-Q3"
+},
+"section_i3/i3_03/i3_03_photo_3": {
+"section": "9.3",
+"question": "9.3-Q3"
+},
+"section_i3/i3_04/i3_04_photo_1": {
+"section": "9.3",
+"question": "9.3-Q4"
+},
+"section_i3/i3_04/i3_04_photo_2": {
+"section": "9.3",
+"question": "9.3-Q4"
+},
+"section_i3/i3_04/i3_04_photo_3": {
+"section": "9.3",
+"question": "9.3-Q4"
+},
+"section_i3/i3_05/i3_05_photo_1": {
+"section": "9.3",
+"question": "9.3-Q5"
+},
+"section_i3/i3_05/i3_05_photo_2": {
+"section": "9.3",
+"question": "9.3-Q5"
+},
+"section_i3/i3_05/i3_05_photo_3": {
+"section": "9.3",
+"question": "9.3-Q5"
+},
+"i_summary/i_section_photo": {
+"section": "9.6",
+"question": null
+},
+"section_j/j01/j01_photo_1": {
+"section": "10",
+"question": "10-Q1"
+},
+"section_j/j01/j01_photo_2": {
+"section": "10",
+"question": "10-Q1"
+},
+"section_j/j01/j01_photo_3": {
+"section": "10",
+"question": "10-Q1"
+},
+"section_j/j02/j02_photo_1": {
+"section": "10",
+"question": "10-Q2"
+},
+"section_j/j02/j02_photo_2": {
+"section": "10",
+"question": "10-Q2"
+},
+"section_j/j02/j02_photo_3": {
+"section": "10",
+"question": "10-Q2"
+},
+"section_j/j03/j03_photo_1": {
+"section": "10",
+"question": "10-Q3"
+},
+"section_j/j03/j03_photo_2": {
+"section": "10",
+"question": "10-Q3"
+},
+"section_j/j03/j03_photo_3": {
+"section": "10",
+"question": "10-Q3"
+},
+"section_j/j04/j04_photo_1": {
+"section": "10",
+"question": "10-Q4"
+},
+"section_j/j04/j04_photo_2": {
+"section": "10",
+"question": "10-Q4"
+},
+"section_j/j04/j04_photo_3": {
+"section": "10",
+"question": "10-Q4"
+},
+"section_j/j05/j05_photo_1": {
+"section": "10",
+"question": "10-Q5"
+},
+"section_j/j05/j05_photo_2": {
+"section": "10",
+"question": "10-Q5"
+},
+"section_j/j05/j05_photo_3": {
+"section": "10",
+"question": "10-Q5"
+},
+"section_j/j06/j06_photo_1": {
+"section": "10",
+"question": "10-Q6"
+},
+"section_j/j06/j06_photo_2": {
+"section": "10",
+"question": "10-Q6"
+},
+"section_j/j06/j06_photo_3": {
+"section": "10",
+"question": "10-Q6"
+},
+"section_j/j07/j07_photo_1": {
+"section": "10",
+"question": "10-Q7"
+},
+"section_j/j07/j07_photo_2": {
+"section": "10",
+"question": "10-Q7"
+},
+"section_j/j07/j07_photo_3": {
+"section": "10",
+"question": "10-Q7"
+},
+"section_j/j08/j08_photo_1": {
+"section": "10",
+"question": "10-Q8"
+},
+"section_j/j08/j08_photo_2": {
+"section": "10",
+"question": "10-Q8"
+},
+"section_j/j08/j08_photo_3": {
+"section": "10",
+"question": "10-Q8"
+},
+"section_j/j09/j09_photo_1": {
+"section": "10",
+"question": "10-Q9"
+},
+"section_j/j09/j09_photo_2": {
+"section": "10",
+"question": "10-Q9"
+},
+"section_j/j09/j09_photo_3": {
+"section": "10",
+"question": "10-Q9"
+},
+"section_j/j10/j10_photo_1": {
+"section": "10",
+"question": "10-Q10"
+},
+"section_j/j10/j10_photo_2": {
+"section": "10",
+"question": "10-Q10"
+},
+"section_j/j10/j10_photo_3": {
+"section": "10",
+"question": "10-Q10"
+},
+"section_j/j11/j11_photo_1": {
+"section": "10",
+"question": "10-Q11"
+},
+"section_j/j11/j11_photo_2": {
+"section": "10",
+"question": "10-Q11"
+},
+"section_j/j11/j11_photo_3": {
+"section": "10",
+"question": "10-Q11"
+},
+"j_summary/j_section_photo": {
+"section": "10.1",
+"question": null
+},
+"section_k/k01_pta/k01_pta_photo_1": {
+"section": "11",
+"question": "11-Q1"
+},
+"section_k/k01_pta/k01_pta_photo_2": {
+"section": "11",
+"question": "11-Q1"
+},
+"section_k/k01_pta/k01_pta_photo_3": {
+"section": "11",
+"question": "11-Q1"
+},
+"section_k/k01/k01_photo_1": {
+"section": "11",
+"question": "11-Q2"
+},
+"section_k/k01/k01_photo_2": {
+"section": "11",
+"question": "11-Q2"
+},
+"section_k/k01/k01_photo_3": {
+"section": "11",
+"question": "11-Q2"
+},
+"section_k/k02/k02_photo_1": {
+"section": "11",
+"question": "11-Q3"
+},
+"section_k/k02/k02_photo_2": {
+"section": "11",
+"question": "11-Q3"
+},
+"section_k/k02/k02_photo_3": {
+"section": "11",
+"question": "11-Q3"
+},
+"section_k/k03/k03_photo_1": {
+"section": "11",
+"question": "11-Q4"
+},
+"section_k/k03/k03_photo_2": {
+"section": "11",
+"question": "11-Q4"
+},
+"section_k/k03/k03_photo_3": {
+"section": "11",
+"question": "11-Q4"
+},
+"section_k/k04/k04_photo_1": {
+"section": "11",
+"question": "11-Q5"
+},
+"section_k/k04/k04_photo_2": {
+"section": "11",
+"question": "11-Q5"
+},
+"section_k/k04/k04_photo_3": {
+"section": "11",
+"question": "11-Q5"
+},
+"section_k/k05/k05_photo_1": {
+"section": "11",
+"question": "11-Q6"
+},
+"section_k/k05/k05_photo_2": {
+"section": "11",
+"question": "11-Q6"
+},
+"section_k/k05/k05_photo_3": {
+"section": "11",
+"question": "11-Q6"
+},
+"section_k/k06/k06_photo_1": {
+"section": "11",
+"question": "11-Q7"
+},
+"section_k/k06/k06_photo_2": {
+"section": "11",
+"question": "11-Q7"
+},
+"section_k/k06/k06_photo_3": {
+"section": "11",
+"question": "11-Q7"
+},
+"section_k/k07/k07_photo_1": {
+"section": "11",
+"question": "11-Q8"
+},
+"section_k/k07/k07_photo_2": {
+"section": "11",
+"question": "11-Q8"
+},
+"section_k/k07/k07_photo_3": {
+"section": "11",
+"question": "11-Q8"
+},
+"section_k/k08/k08_photo_1": {
+"section": "11",
+"question": "11-Q9"
+},
+"section_k/k08/k08_photo_2": {
+"section": "11",
+"question": "11-Q9"
+},
+"section_k/k08/k08_photo_3": {
+"section": "11",
+"question": "11-Q9"
+},
+"section_k/k09/k09_photo_1": {
+"section": "11",
+"question": "11-Q10"
+},
+"section_k/k09/k09_photo_2": {
+"section": "11",
+"question": "11-Q10"
+},
+"section_k/k09/k09_photo_3": {
+"section": "11",
+"question": "11-Q10"
+},
+"section_k/k10/k10_photo_1": {
+"section": "11",
+"question": "11-Q11"
+},
+"section_k/k10/k10_photo_2": {
+"section": "11",
+"question": "11-Q11"
+},
+"section_k/k10/k10_photo_3": {
+"section": "11",
+"question": "11-Q11"
+},
+"section_k/k11/k11_photo_1": {
+"section": "11",
+"question": "11-Q12"
+},
+"section_k/k11/k11_photo_2": {
+"section": "11",
+"question": "11-Q12"
+},
+"section_k/k11/k11_photo_3": {
+"section": "11",
+"question": "11-Q12"
+},
+"section_k/k12/k12_photo_1": {
+"section": "11",
+"question": "11-Q13"
+},
+"section_k/k12/k12_photo_2": {
+"section": "11",
+"question": "11-Q13"
+},
+"section_k/k12/k12_photo_3": {
+"section": "11",
+"question": "11-Q13"
+},
+"section_k/k13/k13_photo_1": {
+"section": "11",
+"question": "11-Q16"
+},
+"section_k/k13/k13_photo_2": {
+"section": "11",
+"question": "11-Q16"
+},
+"section_k/k13/k13_photo_3": {
+"section": "11",
+"question": "11-Q16"
+},
+"section_k/k14/k14_photo_1": {
+"section": "11",
+"question": "11-Q17"
+},
+"section_k/k14/k14_photo_2": {
+"section": "11",
+"question": "11-Q17"
+},
+"section_k/k14/k14_photo_3": {
+"section": "11",
+"question": "11-Q17"
+},
+"k_summary/k_section_photo": {
+"section": "11.1",
+"question": null
+},
+"section_l/l01/l01_photo_1": {
+"section": "12",
+"question": "12-Q1"
+},
+"section_l/l01/l01_photo_2": {
+"section": "12",
+"question": "12-Q1"
+},
+"section_l/l01/l01_photo_3": {
+"section": "12",
+"question": "12-Q1"
+},
+"section_l/l02/l02_photo_1": {
+"section": "12",
+"question": "12-Q2"
+},
+"section_l/l02/l02_photo_2": {
+"section": "12",
+"question": "12-Q2"
+},
+"section_l/l02/l02_photo_3": {
+"section": "12",
+"question": "12-Q2"
+},
+"section_l/l03/l03_photo_1": {
+"section": "12",
+"question": "12-Q3"
+},
+"section_l/l03/l03_photo_2": {
+"section": "12",
+"question": "12-Q3"
+},
+"section_l/l03/l03_photo_3": {
+"section": "12",
+"question": "12-Q3"
+},
+"section_l/l04/l04_photo_1": {
+"section": "12",
+"question": "12-Q4"
+},
+"section_l/l04/l04_photo_2": {
+"section": "12",
+"question": "12-Q4"
+},
+"section_l/l04/l04_photo_3": {
+"section": "12",
+"question": "12-Q4"
+},
+"section_l/l05/l05_photo_1": {
+"section": "12",
+"question": "12-Q5"
+},
+"section_l/l05/l05_photo_2": {
+"section": "12",
+"question": "12-Q5"
+},
+"section_l/l05/l05_photo_3": {
+"section": "12",
+"question": "12-Q5"
+},
+"section_l/l06/l06_photo_1": {
+"section": "12",
+"question": "12-Q6"
+},
+"section_l/l06/l06_photo_2": {
+"section": "12",
+"question": "12-Q6"
+},
+"section_l/l06/l06_photo_3": {
+"section": "12",
+"question": "12-Q6"
+},
+"section_l/l07/l07_photo_1": {
+"section": "12",
+"question": "12-Q7"
+},
+"section_l/l07/l07_photo_2": {
+"section": "12",
+"question": "12-Q7"
+},
+"section_l/l07/l07_photo_3": {
+"section": "12",
+"question": "12-Q7"
+},
+"section_l/l08/l08_photo_1": {
+"section": "12",
+"question": "12-Q8"
+},
+"section_l/l08/l08_photo_2": {
+"section": "12",
+"question": "12-Q8"
+},
+"section_l/l08/l08_photo_3": {
+"section": "12",
+"question": "12-Q8"
+},
+"section_l/l09/l09_photo_1": {
+"section": "12",
+"question": "12-Q9"
+},
+"section_l/l09/l09_photo_2": {
+"section": "12",
+"question": "12-Q9"
+},
+"section_l/l09/l09_photo_3": {
+"section": "12",
+"question": "12-Q9"
+},
+"section_l/l10/l10_photo_1": {
+"section": "12",
+"question": "12-Q10"
+},
+"section_l/l10/l10_photo_2": {
+"section": "12",
+"question": "12-Q10"
+},
+"section_l/l10/l10_photo_3": {
+"section": "12",
+"question": "12-Q10"
+},
+"section_l/l11/l11_photo_1": {
+"section": "12",
+"question": "12-Q11"
+},
+"section_l/l11/l11_photo_2": {
+"section": "12",
+"question": "12-Q11"
+},
+"section_l/l11/l11_photo_3": {
+"section": "12",
+"question": "12-Q11"
+},
+"section_l/l12/l12_photo_1": {
+"section": "12",
+"question": "12-Q12"
+},
+"section_l/l12/l12_photo_2": {
+"section": "12",
+"question": "12-Q12"
+},
+"section_l/l12/l12_photo_3": {
+"section": "12",
+"question": "12-Q12"
+},
+"l_summary/l_section_photo": {
+"section": "12.1",
+"question": null
+},
+"section_n/general_photo_1": {
+"section": "14",
+"question": null
+},
+"section_n/general_photo_2": {
+"section": "14",
+"question": null
+},
+"section_n/general_photo_3": {
+"section": "14",
+"question": null
+}
+}
+}

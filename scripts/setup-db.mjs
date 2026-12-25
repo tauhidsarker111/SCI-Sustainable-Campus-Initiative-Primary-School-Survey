@@ -1,0 +1,47 @@
+// Creates the tables and loads data/schools.json. Safe to run again: locations fixed in
+// the admin page, hidden comments and photos are kept.
+import { readFile } from "node:fs/promises";
+import { openDb } from "./db.mjs";
+
+const db = openDb();
+const schema = await readFile(new URL("../lib/schema.sql", import.meta.url), "utf8");
+const schools = JSON.parse(await readFile(new URL("../data/schools.json", import.meta.url), "utf8"));
+await db.executeMultiple(schema);
+
+const statements = [];
+for (const s of schools) {
+  const { id, name, union, emis, lat, lng, loc, answers, needs, notes, ...data } = s;
+  statements.push({
+    sql: `INSERT INTO schools (id,name,union_code,emis,lat,lng,loc,data) VALUES (?,?,?,?,?,?,?,?)
+          ON CONFLICT(id) DO UPDATE SET name=excluded.name, union_code=excluded.union_code, emis=excluded.emis, data=excluded.data,
+            lat=CASE WHEN loc='admin' THEN lat ELSE excluded.lat END,
+            lng=CASE WHEN loc='admin' THEN lng ELSE excluded.lng END,
+            loc=CASE WHEN loc='admin' THEN loc ELSE excluded.loc END`,
+    args: [id, name, union, emis, lat, lng, loc, JSON.stringify(data)],
+  });
+  for (const [qid, a] of Object.entries(answers))
+    statements.push({
+      sql: `INSERT INTO answers (school_id,question_id,status,condition,priority,details,comment) VALUES (?,?,?,?,?,?,?)
+            ON CONFLICT DO UPDATE SET status=excluded.status, condition=excluded.condition, priority=excluded.priority, details=excluded.details, comment=excluded.comment`,
+      args: [id, qid, ...a],
+    });
+  for (const n of needs)
+    statements.push({
+      sql: `INSERT INTO needs (school_id,rank,need,reason,cost,body) VALUES (?,?,?,?,?,?)
+            ON CONFLICT DO UPDATE SET need=excluded.need, reason=excluded.reason, cost=excluded.cost, body=excluded.body`,
+      args: [id, ...n],
+    });
+  for (const n of notes)
+    statements.push({
+      sql: `INSERT INTO notes (school_id,section,title,problems,actions,budget,timeline,body) VALUES (?,?,?,?,?,?,?,?)
+            ON CONFLICT DO UPDATE SET title=excluded.title, problems=excluded.problems, actions=excluded.actions, budget=excluded.budget, timeline=excluded.timeline, body=excluded.body`,
+      args: [id, ...n],
+    });
+}
+for (let i = 0; i < statements.length; i += 1000) {
+  await db.batch(statements.slice(i, i + 1000), "write");
+  process.stdout.write(`\r${Math.min(i + 1000, statements.length)} / ${statements.length}`);
+}
+const count = async (t) => (await db.execute(`SELECT count(*) AS n FROM ${t}`)).rows[0].n;
+console.log(`\nDone: ${await count("schools")} schools, ${await count("answers")} answers, ${await count("needs")} needs, ${await count("notes")} notes`);
+db.close();
