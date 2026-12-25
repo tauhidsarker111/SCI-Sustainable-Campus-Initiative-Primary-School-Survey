@@ -45,8 +45,8 @@ main { padding-bottom: 56px; } main:has(> .explorer:only-child) { padding-bottom
 .crumb { font-size: .92rem; margin-bottom: 6px; }
 
 /* map explorer */
-.explorer { display: grid; grid-template-columns: minmax(330px, 410px) 1fr; height: calc(100dvh - var(--bar) - var(--dock)); min-height: 520px; }
-.panel { display: flex; flex-direction: column; gap: 12px; padding: 20px 20px 0; background: var(--card); overflow-y: auto; border-right: 1px solid var(--line); }
+.explorer { display: grid; grid-template-columns: minmax(330px, 410px) 1fr; }
+.panel { display: flex; flex-direction: column; gap: 12px; padding: 20px 20px 0; background: var(--card); border-right: 1px solid var(--line); }
 .panel h1 { font-size: 1.6rem; } .panel h1 b { color: var(--orange); font-weight: 700; } .panel .lead { font-size: .95rem; margin: -4px 0 0; } .panel .count { margin: 0; }
 .field { display: grid; gap: 4px; min-width: 0; } .field > span, .field > label { font-size: .86rem; font-weight: 600; }
 .field input, .field select { width: 100%; min-height: 44px; padding: 8px 12px; border: 1px solid #9db5af; border-radius: 8px; background: #fff; }
@@ -57,7 +57,7 @@ main { padding-bottom: 56px; } main:has(> .explorer:only-child) { padding-bottom
 .pin { flex: none; display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 1px 4px #0b2a2688; font: 800 13px/1 var(--body); font-style: normal; color: #fff; background: var(--teal); }
 .pin.good { background: var(--good); } .pin.mid { background: var(--mid); color: #0b0b0b; } .pin.bad { background: var(--bad); } .pin.none { background: var(--none); color: #0b0b0b; } .pin.plain { background: var(--orange); width: 18px; height: 18px; margin: 2px; }
 .pin.sel { transform: scale(1.55); outline: 3px solid var(--ink); } .pin.picked { width: 30px; height: 30px; font-size: 20px; background: var(--orange); outline: 3px solid #fff; }
-.stage { position: relative; min-width: 0; } .map { position: relative; height: 100%; min-height: 320px; isolation: isolate; } .map .map-box { position: absolute; inset: 0; background: var(--water); font-family: var(--body); }
+.results .more { padding: 14px 20px; } .stage { position: sticky; top: var(--bar); height: calc(100dvh - var(--bar) - var(--dock)); min-height: 440px; min-width: 0; } .map { position: relative; height: 100%; min-height: 320px; isolation: isolate; } .map .map-box { position: absolute; inset: 0; background: var(--water); font-family: var(--body); }
 .union { fill: var(--fill, var(--land)); fill-opacity: 1; stroke: #fff; stroke-width: 2.5; transition: fill .45s, stroke-width .2s, opacity .3s; } .union:hover { stroke-width: 5; filter: brightness(1.05); } .union.on { stroke: var(--orange); stroke-width: 4; } .union.dim { opacity: .5; }
 .union-name small { display: block; font: 600 12px/1.2 var(--body); color: #3b5a2b; text-align: center; margin-top: 2px; }
 .leaflet-marker-icon em { position: absolute; left: 24px; top: 50%; translate: 0 -50%; width: max-content; max-width: 150px; font: 600 12px/1.25 var(--body); color: var(--ink); text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 6px #fff; display: none; pointer-events: none; } .near .leaflet-marker-icon em { display: block; }
@@ -133,7 +133,7 @@ details { margin-top: 14px; } summary { cursor: pointer; font-weight: 600; paddi
 @media (max-width: 1080px) { .top > div { flex-wrap: wrap; } .top nav { margin-left: -12px; width: calc(100% + 12px); } html { scroll-padding-top: 130px; } :root { --bar: 124px; } }
 @media (max-width: 820px) {
   .explorer { display: flex; flex-direction: column; height: auto; } .panel { display: contents; }
-  .explorer { padding: 16px 14px 0; gap: 12px; background: var(--card); } .panel > * { order: 0; } .stage { order: 1; height: 62dvh; margin: 0 -14px; } .panel .count { order: 2; } .results { order: 3; margin: 0 -14px; max-height: 60dvh; overflow-y: auto; }
+  .explorer { padding: 16px 14px 0; gap: 12px; background: var(--card); } .panel > * { order: 0; } .stage { order: 1; position: relative; top: 0; min-height: 320px; height: 62dvh; margin: 0 -14px; } .panel .count { order: 2; } .results { order: 3; margin: 0 -14px; }
   .map .pin { width: 17px; height: 17px; border-width: 1.5px; font-size: 10px; } .map .pin.plain { width: 13px; height: 13px; margin: 6px; } .leaflet-tooltip.union-name { font-size: 14px; } .top nav a { padding: 8px 9px; font-size: .94rem; }
   .intro, .locate { grid-template-columns: 1fr; } .locate .map { min-height: 420px; } .glance { grid-template-columns: 1fr 1fr; } .glance dd { font-size: 2rem; } .ubars > div { grid-template-columns: 96px 1fr; } .hbars li { grid-template-columns: 1fr; padding-right: 0; } .brand .org { display: none; } .brand b { font-size: 1rem; } .brand small { font-size: .7rem; } .brand { gap: 8px; } .brand img { width: 40px; height: 40px; } :root { --dock: 60px; } .dock { gap: 8px; } .who { gap: 7px; } .who img { width: 40px; height: 40px; } .who b { font-size: .84rem; } .who-text > span { font-size: .66rem; } .who small { font-size: .68rem; } .who.dev img { width: 28px; height: 28px; } .who.dev b { font-size: .72rem; }
   .hud { min-width: 0; padding: 8px 11px; left: 8px; top: 8px; } .hud > b { font-size: 1rem; } .hud dl { gap: 13px; margin: 3px 0 5px; } .hud dd { font-size: 1.1rem; } .hud dt { font-size: .7rem; } .hud button { font-size: .78rem; padding: 3px 9px; } .base-switch { top: 8px; right: 8px; flex-direction: column; } .tools { display: none; } .scale { font-size: .72rem; bottom: 22px; left: 8px; } .union-name small { display: none; } .map .pin.plain.s0 { width: 9px; height: 9px; margin: 8px; } .map .pin.plain.s2 { width: 16px; height: 16px; margin: 5px; } .says { columns: 1; }

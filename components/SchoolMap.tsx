@@ -38,6 +38,8 @@ export default function SchoolMap({ pins, union = "", selected, onSelect, onUnio
       if (gone || !box.current || map.current) return;
       const leaflet = (mod as unknown as { default?: typeof import("leaflet") }).default ?? mod;
       L.current = leaflet;
+      // The wheel scrolls the page. It zooms the map only with Ctrl/Cmd or in full screen.
+      box.current.addEventListener("wheel", (e) => { if (!e.ctrlKey && !e.metaKey && !document.fullscreenElement) e.stopPropagation(); }, { capture: true, passive: true });
       const m = leaflet.map(box.current, { zoomControl: false, zoomSnap: 0.25, fadeAnimation: false, minZoom: 9, maxZoom: 18, scrollWheelZoom: true });
       leaflet.control.zoom({ position: "bottomright", zoomInTitle: "বড় করুন", zoomOutTitle: "ছোট করুন" }).addTo(m);
       m.attributionControl.setPrefix(false);

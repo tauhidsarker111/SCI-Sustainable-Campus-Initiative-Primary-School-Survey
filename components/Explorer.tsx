@@ -5,6 +5,8 @@ import SchoolMap, { type Pin, type Shade } from "./SchoolMap";
 import { bn, meta, question, SIGN, STATUS, tone, unionName, type Status, type Tone } from "@/lib/meta";
 
 export type MapSchool = { id: string; name: string; emis: string; union: string; lat: number | null; lng: number | null; loc: string; students: number; teachers: number; critical: number };
+/** The list shows only the largest schools, so the page itself scrolls instead of a box inside it. */
+const TOP = 10;
 const LETTER: Record<string, Status | undefined> = { y: "yes", p: "partial", n: "no", x: "na", o: "not_observed" };
 const QUICK: [string, string][] = [["3-Q1", "শ্রেণিকক্ষ"], ["4-Q1", "নিরাপদ পানি"], ["4-Q6", "আলাদা টয়লেট"], ["5-Q1", "সীমানা প্রাচীর"], ["6-Q1", "খেলার মাঠ"], ["7-Q16", "বিদ্যুৎ"], ["7-Q4", "ইন্টারনেট"], ["8-Q6", "লাইব্রেরি"]];
 const clean = (s: string) => s.normalize("NFC").toLowerCase().replace(/[০-৯]/g, (d) => String("০১২৩৪৫৬৭৮৯".indexOf(d))).replace(/ী/g, "ি").replace(/ূ/g, "ু").replace(/ঙ্গ/g, "ংগ").replace(/[\s.,।\-]+/g, " ").trim();
@@ -73,7 +75,7 @@ export default function Explorer({ schools, status, initialQ }: { schools: MapSc
     return () => { clearInterval(id); clearTimeout(late); removeEventListener("pointerdown", stop); removeEventListener("keydown", stop); };
   }, [tour]);
   const sel = all.find((s) => s.id === picked);
-  const lost = list.filter((s) => s.lat === null).length;
+  const top = useMemo(() => [...list].sort((a, b) => b.students - a.students).slice(0, TOP), [list]);
 
   return (
     <section className="explorer" id="map">
@@ -104,12 +106,13 @@ export default function Explorer({ schools, status, initialQ }: { schools: MapSc
             <li><i className="pin none">{SIGN.none}</i>প্রযোজ্য নয় <b>{bn(count("none"))}</b></li>
           </ul>
           <Link href={`/questions/${chosen.id}`}>সব বিদ্যালয়ের উত্তর দেখুন</Link></div>}
-        <p className="count" aria-live="polite">{bn(list.length)}টি বিদ্যালয়{lost > 0 && `, এর ${bn(lost)}টির অবস্থান মানচিত্রে নেই`}</p>
+        <p className="count" aria-live="polite">{list.length > TOP ? `শিক্ষার্থী সংখ্যায় শীর্ষ ${bn(TOP)}টি বিদ্যালয়` : `${bn(list.length)}টি বিদ্যালয়`}</p>
         <ul className="results">
-          {list.map((s) => <li key={s.id}><button type="button" aria-current={s.id === picked || undefined} onClick={() => setPicked(s.id)}>
+          {top.map((s) => <li key={s.id}><button type="button" aria-current={s.id === picked || undefined} onClick={() => setPicked(s.id)}>
             <span className={`pin ${s.tone}`} aria-hidden="true">{s.tone === "plain" ? "" : SIGN[s.tone]}</span>
             <span><b>{s.name}</b><small>{unionName(s.union)}, শিক্ষার্থী {bn(s.students)}{s.lat === null && ", অবস্থান নেই"}</small></span></button></li>)}
           {!list.length && <li className="empty">এই নামে কোনো বিদ্যালয় পাওয়া যায়নি। নামের একটি অংশ লিখে দেখুন।</li>}
+          {list.length > TOP && <li className="more"><Link href="/schools">সব বিদ্যালয়ের তালিকা দেখুন</Link></li>}
         </ul>
       </div>
       <div className="stage" data-full>
