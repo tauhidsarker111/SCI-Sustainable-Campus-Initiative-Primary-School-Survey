@@ -1,5 +1,5 @@
-// Creates the tables and loads data/schools.json. Safe to run again: locations fixed in
-// the admin page, hidden comments and photos are kept.
+// Creates the tables and loads data/schools.json once. After that the website's own data is
+// the original: edits made in /admin are never overwritten, unless you run it with --force.
 import { readFile } from "node:fs/promises";
 import { openDb } from "./db.mjs";
 
@@ -8,13 +8,17 @@ const schema = await readFile(new URL("../lib/schema.sql", import.meta.url), "ut
 const schools = JSON.parse(await readFile(new URL("../data/schools.json", import.meta.url), "utf8"));
 await db.executeMultiple(schema);
 
-// Vercel runs this with --if-needed on every deploy: a full database is left alone.
-if (process.argv.includes("--if-needed")) {
-  const sum = (f) => schools.reduce((n, s) => n + f(s), 0);
-  const want = [schools.length, sum((s) => Object.keys(s.answers).length), sum((s) => s.needs.length), sum((s) => s.notes.length)];
-  const { rows } = await db.execute("SELECT (SELECT count(*) FROM schools) a, (SELECT count(*) FROM answers) b, (SELECT count(*) FROM needs) c, (SELECT count(*) FROM notes) d");
-  const have = [rows[0].a, rows[0].b, rows[0].c, rows[0].d].map(Number);
-  if (have.every((n, i) => n >= want[i])) { console.log(`Database already has ${have[0]} schools, nothing to load.`); db.close(); process.exit(0); }
+const loaded = async () => (await db.execute("SELECT 1 FROM settings WHERE key='loaded'")).rows.length > 0;
+const markLoaded = () => db.execute("INSERT INTO settings (key, value) VALUES ('loaded', datetime('now')) ON CONFLICT DO NOTHING");
+if (!process.argv.includes("--force")) {
+  if (!(await loaded())) {
+    // Databases filled before this mark existed: complete ones are marked, not loaded again.
+    const sum = (f) => schools.reduce((n, s) => n + f(s), 0);
+    const want = [schools.length, sum((s) => Object.keys(s.answers).length), sum((s) => s.needs.length), sum((s) => s.notes.length)];
+    const { rows } = await db.execute("SELECT (SELECT count(*) FROM schools) a, (SELECT count(*) FROM answers) b, (SELECT count(*) FROM needs) c, (SELECT count(*) FROM notes) d");
+    if ([rows[0].a, rows[0].b, rows[0].c, rows[0].d].every((n, i) => Number(n) >= want[i])) await markLoaded();
+  }
+  if (await loaded()) { console.log("Survey data is already in the database, nothing changed."); db.close(); process.exit(0); }
 }
 
 const statements = [];
@@ -51,6 +55,7 @@ for (let i = 0; i < statements.length; i += 1000) {
   await db.batch(statements.slice(i, i + 1000), "write");
   process.stdout.write(`\r${Math.min(i + 1000, statements.length)} / ${statements.length}`);
 }
+await markLoaded();
 const count = async (t) => (await db.execute(`SELECT count(*) AS n FROM ${t}`)).rows[0].n;
 console.log(`\nDone: ${await count("schools")} schools, ${await count("answers")} answers, ${await count("needs")} needs, ${await count("notes")} notes`);
 db.close();

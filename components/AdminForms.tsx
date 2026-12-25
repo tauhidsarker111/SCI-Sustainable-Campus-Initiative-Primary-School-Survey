@@ -9,7 +9,8 @@ const Say = ({ r }: { r: Result }) => <p aria-live="polite" className={r.error ?
 
 export function LoginForm() {
   const [r, act, busy] = useActionState(signIn, {});
-  return <form action={act} className="stack"><label className="field"><span>পাসওয়ার্ড</span><input type="password" name="password" required autoComplete="current-password" /></label><button className="btn" disabled={busy}>লগইন</button><Say r={r} /></form>;
+  const [shown, setShown] = useState(false);
+  return <form action={act} className="stack"><div className="field"><label htmlFor="password">পাসওয়ার্ড</label><div className="secret"><input id="password" type={shown ? "text" : "password"} name="password" required autoComplete="current-password" autoCapitalize="none" autoCorrect="off" spellCheck={false} /><button type="button" aria-pressed={shown} aria-controls="password" aria-label={shown ? "পাসওয়ার্ড লুকান" : "পাসওয়ার্ড দেখান"} onClick={() => setShown(!shown)}>{shown ? "লুকান" : "দেখান"}</button></div></div><button className="btn" disabled={busy}>লগইন</button><Say r={r} /></form>;
 }
 
 export function LocationForm({ id, name, union, lat, lng }: { id: string; name: string; union: string; lat: number | null; lng: number | null }) {
