@@ -75,6 +75,9 @@ export default function Explorer({ schools, status, initialQ }: { schools: MapSc
     return () => { clearInterval(id); clearTimeout(late); removeEventListener("pointerdown", stop); removeEventListener("keydown", stop); };
   }, [tour]);
   const sel = all.find((s) => s.id === picked);
+  const card = useRef<HTMLElement>(null);
+  // On a phone the map is above the list, so the card can open off screen.
+  useEffect(() => { card.current?.scrollIntoView({ block: "nearest" }); }, [picked]);
   const top = useMemo(() => [...list].sort((a, b) => b.students - a.students).slice(0, TOP), [list]);
 
   return (
@@ -112,7 +115,7 @@ export default function Explorer({ schools, status, initialQ }: { schools: MapSc
             <span className={`pin ${s.tone}`} aria-hidden="true">{s.tone === "plain" ? "" : SIGN[s.tone]}</span>
             <span><b>{s.name}</b><small>{unionName(s.union)}, শিক্ষার্থী {bn(s.students)}{s.lat === null && ", অবস্থান নেই"}</small></span></button></li>)}
           {!list.length && <li className="empty">এই নামে কোনো বিদ্যালয় পাওয়া যায়নি। নামের একটি অংশ লিখে দেখুন।</li>}
-          {list.length > TOP && <li className="more"><Link href="/schools">সব বিদ্যালয়ের তালিকা দেখুন</Link></li>}
+          {list.length > TOP && <li className="more"><Link href={union ? `/schools?union=${union}` : "/schools"}>{union && `${unionName(union)}: `}সব বিদ্যালয়ের তালিকা দেখুন</Link></li>}
         </ul>
       </div>
       <div className="stage" data-full>
@@ -123,7 +126,7 @@ export default function Explorer({ schools, status, initialQ }: { schools: MapSc
         </div>
         <SchoolMap shade={shade} onHover={setHover} pins={pins} union={union} selected={picked} zoomTo={picked} onSelect={setPicked} onUnion={(u) => { setUnion(u === union ? "" : u); setPicked(""); }} />
         {!sel && <p className="scale">{q ? <><i className="ramp" />কম থেকে বেশি বিদ্যালয়ের উত্তর ভালো</> : <><i className="ramp" />কম থেকে বেশি শিক্ষার্থী<span className="sizes"><i className="pin plain s0" /><i className="pin plain s1" /><i className="pin plain s2" /></span>১০০-র কম, ১০০–১৯৯, ২০০+</>}</p>}
-        {sel && <article className="card-pop" aria-live="polite">
+        {sel && <article ref={card} className="card-pop" aria-live="polite">
           <button type="button" className="x" onClick={() => setPicked("")} aria-label="বন্ধ করুন">×</button>
           <h2>{sel.name}</h2><p>{unionName(sel.union)}</p>
           <dl><div><dt>শিক্ষার্থী</dt><dd>{bn(sel.students)}</dd></div><div><dt>শিক্ষক</dt><dd>{bn(sel.teachers)}</dd></div><div><dt>সংকটজনক বিষয়</dt><dd>{bn(sel.critical)}</dd></div></dl>

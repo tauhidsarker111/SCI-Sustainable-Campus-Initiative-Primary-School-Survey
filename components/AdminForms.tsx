@@ -48,7 +48,7 @@ export function LocationForm({ id, name, union, lat, lng }: { id: string; name: 
         <a className="btn ghost" target="_blank" rel="noreferrer" href={`https://www.google.com/maps/search/${encodeURIComponent(`${name} কালীগঞ্জ গাজীপুর`)}`}>১. গুগল ম্যাপে এই বিদ্যালয় খুঁজুন</a>
         <label className="field"><span>২. গুগল ম্যাপের লিংক বা জিপিএস সংখ্যা বসান</span><input value={text} onChange={(e) => read(e.target.value)} placeholder="23.9500, 90.5600" /></label>
         <button type="button" className="btn ghost" onClick={here}>৩. বিদ্যালয়ে দাঁড়িয়ে আমার অবস্থান নিন</button>
-        <p>৪. অথবা মানচিত্রে সঠিক জায়গায় চাপ দিন।</p>
+        <p>৪. অথবা মানচিত্রে সঠিক জায়গায় চাপ দিন। মানচিত্র বড় করতে + চাপুন, বা Ctrl ধরে স্ক্রল করুন।</p>
         <input type="hidden" name="id" value={id} /><input type="hidden" name="lat" value={at?.[0] ?? ""} /><input type="hidden" name="lng" value={at?.[1] ?? ""} />
         <p className="coords">{at ? `${at[0]}, ${at[1]}` : "এখনো কোনো জায়গা বাছাই হয়নি"}</p>
         {say && <p className="count">{say}</p>}

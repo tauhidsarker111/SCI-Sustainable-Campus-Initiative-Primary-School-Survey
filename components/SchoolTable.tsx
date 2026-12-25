@@ -6,9 +6,9 @@ import { bn, LOC, meta, unionName } from "@/lib/meta";
 export type Row = { id: string; name: string; union: string; emis: string; students: number; girls: number; boys: number; teachers: number; vacant: number; ratio: number; special: number; poor: number; dropout: number; critical: number; high: number; loc: string };
 const COLS: [keyof Row, string][] = [["students", "শিক্ষার্থী"], ["girls", "ছাত্রী"], ["boys", "ছাত্র"], ["teachers", "শিক্ষক"], ["vacant", "শূন্য পদ"], ["ratio", "শিক্ষকপ্রতি শিক্ষার্থী"], ["special", "বিশেষ চাহিদা"], ["poor", "সহায়তা প্রয়োজন"], ["dropout", "ঝরে পড়ার ঝুঁকি"], ["critical", "সংকটজনক বিষয়"], ["high", "উচ্চ অগ্রাধিকার"]];
 
-export default function SchoolTable({ rows }: { rows: Row[] }) {
+export default function SchoolTable({ rows, initialUnion }: { rows: Row[]; initialUnion: string }) {
   const [text, setText] = useState("");
-  const [union, setUnion] = useState("");
+  const [union, setUnion] = useState(initialUnion);
   const [sort, setSort] = useState<{ key: keyof Row; down: boolean }>({ key: "id", down: false });
   const list = useMemo(() => {
     const t = text.normalize("NFC").trim().toLowerCase();
